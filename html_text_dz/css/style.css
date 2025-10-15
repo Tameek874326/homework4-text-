@@ -1,0 +1,32 @@
+.one {
+    font-family: "Open Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 30px;
+    text-align: justify;
+
+}
+
+.two {
+    text-decoration: line-through;
+    text-decoration-style: ;
+    line-height: 30px;
+}
+
+.three {
+    text-align: center;
+}
+
+
+#four {
+    color: rgb(2, 2, 114);
+    word-spacing: 30px;
+    text-decoration: overline;
+    text-decoration-style: wavy;
+}
+
+.five {
+    letter-spacing: 5px;
+    text-decoration: underline;
+    text-decoration-style: double;
+}
